@@ -1,0 +1,50 @@
+# Dataset and base
+/base/
+/Dataset/
+
+# Virtual environments
+/VM2/
+/Notebooks/VM/
+venv/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Pretrained models
+/models/pretrained_archive/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Generated outputs
+/outputs/
+
+# Web application cache
+/VIM_Web_Application/state/
+node_modules/
+dist/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Sensitive information
+.env
+.env.*
+secrets.toml
+*.pem
+
+# Temporary files
+*.log
+*.tmp
+*.zip
+/VIM_Project_Tree.txt
+
+/Dataset_NLQ_Prepared_audit_report/

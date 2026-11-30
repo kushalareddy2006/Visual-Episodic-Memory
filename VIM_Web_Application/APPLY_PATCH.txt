@@ -1,0 +1,17 @@
+VIM Focused Update: Add one evidence frame with bounding boxes to each retrieved result.
+
+Files included:
+- backend/main.py  -> replace E:\Computervision\VIM_Web_Application\backend\main.py
+- main.tsx         -> replace E:\Computervision\VIM_Web_Application\frontend\src\main.tsx
+
+After copying the files, rebuild and restart:
+1) cd "E:\Computervision\VIM_Web_Application"
+2) .\rebuild_vim.bat   (or run your frontend build command)
+3) Ctrl+C old server
+4) .\start.bat
+
+What changed:
+- Search results now show one evidence frame with bounding boxes.
+- Bounding boxes try to focus on classes mentioned in the question (example: bottle for "Where did I leave the bottle?").
+- If no question-specific match is found at that moment, the frame falls back to available detections near that timestamp.
+- All existing pages/options remain unchanged.
