@@ -99,14 +99,14 @@ Results below are from the course report and saved notebook experiments, not new
 
 ### Object detection — labeled development pilot
 
-12 manually annotated development images, 40 ground-truth boxes.
+12 manually annotated development images, 40 ground-truth boxes.Faster R-CNN(after optimization)
 
 | Metric | Faster R-CNN | YOLO26n |
 |---|---:|---:|
-| Precision | 13.13% | 42.50% |
-| Recall | 52.50% | 42.50% |
-| F1 | 21.00% | 42.50% |
-| Cached AP50 | 55.10% | 44.73% |
+| Precision | 61.54% | 42.50% |
+| Recall | 40.00% | 42.50% |
+| F1 | 48.48% | 42.50% |
+| Cached AP50 | 51.89% | 44.73% |
 | Recorded mean CPU latency | 3,481.61 ms | 54.76 ms |
 
 An exploratory confidence sweep increased Faster R-CNN F1 to 48.48% at threshold 0.875 on the same development labels. This is not independent validation. Cached AP is confidence-truncated and is not official COCO mAP. Detector fine-tuning was not established by the reported experiments.
