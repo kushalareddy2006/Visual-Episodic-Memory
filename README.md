@@ -12,6 +12,10 @@ Academic course project | 23AID301 — Computer Vision | Amrita Vishwa Vidyapeet
 
 ## Website demonstration
 
+[![VIM website demonstration preview](./VIM_Demo_Preview.jpg)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/download/v1.0/Demo_Website.mp4)
+
+*Click the preview to download the full demonstration video.*
+
 [![Download website demo](https://img.shields.io/badge/Demo-Download%20Video-red?logo=youtube&logoColor=white)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/download/v1.0/Demo_Website.mp4)
 
 - [Download the complete website demonstration (MP4, 107.33 MB)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/download/v1.0/Demo_Website.mp4)
