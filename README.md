@@ -12,12 +12,12 @@ Academic course project | 23AID301 — Computer Vision | Amrita Vishwa Vidyapeet
 
 ## Website demonstration
 
-[![Website Demo](https://img.shields.io/badge/Website%20Demo-Download%20MP4-blue?style=for-the-badge&logo=github)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/tag/v1.0)
+[![Download website demo](https://img.shields.io/badge/Demo-Download%20Video-red?logo=youtube&logoColor=white)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/download/v1.0/Demo_Website.mp4)
 
-- [View the demonstration release (v1.0)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/tag/v1.0)
-- [Download Demo_Website.mp4 (107.33 MB)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/download/v1.0/Demo_Website.mp4)
+- [Download the complete website demonstration (MP4, 107.33 MB)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/download/v1.0/Demo_Website.mp4)
+- [View release v1.0 and demonstration details](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/tag/v1.0)
 
-The recorded demonstration showcases the local VIM web application. Download the MP4 from the release to watch it. This is not a publicly hosted inference service.
+The video is hosted as a GitHub Release asset. Download it to watch locally. The application itself runs locally and is not a publicly hosted inference service.
 
 ## Overview
 
