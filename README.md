@@ -12,7 +12,12 @@ Academic course project | 23AID301 — Computer Vision | Amrita Vishwa Vidyapeet
 
 ## Website demonstration
 
-The recorded website demonstration is intended to accompany this repository. **Video upload pending.** The planned filename is `Demo_Website.mp4` in the repository root. The application runs locally; this is not a publicly hosted inference service.
+[![Website Demo](https://img.shields.io/badge/Website%20Demo-Download%20MP4-blue?style=for-the-badge&logo=github)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/tag/v1.0)
+
+- [View the demonstration release (v1.0)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/tag/v1.0)
+- [Download Demo_Website.mp4 (107.33 MB)](https://github.com/kushalareddy2006/Visual-Episodic-Memory/releases/download/v1.0/Demo_Website.mp4)
+
+The recorded demonstration showcases the local VIM web application. Download the MP4 from the release to watch it. This is not a publicly hosted inference service.
 
 ## Overview
 
